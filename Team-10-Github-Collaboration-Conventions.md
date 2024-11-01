@@ -34,6 +34,7 @@ git restore README.md  # 특정 파일 대상
 ```
 ***
 # Github 협업 절차
+## I. 내 작업물을 Github에 올리기
 ### 1. Create Issue
 - [Issues 페이지](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-10/issues)에 접속, 우측 상단 초록색 `New Issue` 버튼 클릭
 - 해당 Feature에서 다룰 개발 사항을 한줄요약 해서 이슈 제목으로 기입합니다.
@@ -108,3 +109,18 @@ git push origin feature/123
 ### 6. (PM) Review Code & Merge Pull Request
 - PM을 비롯한 Reviewer들이 코드를 리뷰하고 코드 구석구석에 코멘트를 달게 됩니다. Pull Request Assignee에는 해당 코멘트를 ASAP로 확인하고, 피드백을 반영하여야 합니다.
 - Reviewer 모두가 Approve를 한 경우, PM이 최종적으로 Pull Request를 Merge 합니다. 이제 드디어 개발한 결과물이 `main` 브랜치에 반영된 것입니다! 🎊 
+
+***
+## II. 남의 작업물을 로컬 디바이스로 받아오기
+### 1. git fetch
+- `git fetch -pP`: origin (github)에 올라가있는 모든 브랜치의 상태를, 로컬 디바이스로 받아옵니다.
+- `git fetch origin feature/123`: origin에 올라가있는 `feature/123` 브랜치의 상태를, 로컬 디바이스로 받아옵니다.
+
+### 2. git switch
+- 앞서 git fetch 기능을 사용하여 origin으로부터 브랜치 상태를 받아왔다면, 이제는 현재 브랜치를 그쪽으로 변경합니다.
+- `git switch feature/123`: 현재 브랜치를 `feature/123`으로 변경합니다.
+  - 주의: fetch를 하지 않은 경우, 로컬 디바이스는 해당 브랜치의 존재를 모르기 때문에 에러가 납니다. (에러 메시지: `fatal: invalid reference: feature/123`)
+
+### 3. (필요시) git pull
+- 주의: pull 하려는 브랜치로 반드시 먼저 변경해둬야 합니다. (git switch 사용) 잘못하면 git tracker가 꼬여서 예상치 못한 동작을 할 수 있습니다.
+- `git pull origin feature/123`: 로컬 디바이스에서의 해당 브랜치 위치보다 origin에서의 위치가 앞서나간 경우, 해당 브랜치의 최신 상태를 로컬 디바이스로 불러옵니다.
