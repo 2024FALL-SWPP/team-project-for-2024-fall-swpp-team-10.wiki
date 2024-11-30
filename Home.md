@@ -1,6 +1,9 @@
 Hello, we are Team 10. Welcome to our team project repository!
 
 ***
+### 📢 Notice
+Most of our documents are managed in our **Team Notion Workspace**. Refer to the sidebar of this page.
+
 
 ### 👋 About Us
 | Name | Affiliation | Student ID | Role   | Github ID                                      | Email                   |
