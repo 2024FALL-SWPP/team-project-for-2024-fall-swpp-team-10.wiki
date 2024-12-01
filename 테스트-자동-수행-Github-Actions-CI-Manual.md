@@ -14,11 +14,12 @@ Github에 push가 이루어지는 순간, 자동으로 수행됩니다.
 ***
 
 ### Q. 결과는 어떻게 확인하나요?
-> 아래 2가지 방법 중 원하는 방법으로 확인
+> 아래 3가지 방법 중 원하는 방법으로 확인
 
 1. Pull Request 최하단에 아래와 같이 테스트 결과가 표시됩니다. 2개 모두 녹색 Check 표시가 뜨면, 테스트가 모두 성공한 것입니다. (예시: 아래 사진)
     <img width="934" alt="Screenshot 2024-12-01 at 2 09 43 AM" src="https://github.com/user-attachments/assets/2fe95244-4625-4355-91de-90734b940834">
-2. [Actions 페이지](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-10/actions)로 이동해서, 본인이 Push 한 여파로 수행된 Workflow의 결과를 확인할 수 있습니다.
+2. Pull Request 페이지에서 Checks 메뉴 클릭해서 결과 확인
+3. [Actions 페이지](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-10/actions)로 이동해서, 본인이 Push 한 여파로 수행된 Workflow의 결과를 확인할 수 있습니다.
     - 다음 정보들이 표시됩니다. (예시: 아래 사진)
         - 테스트가 수행된 순간의 가장 최근 Commit Name
         - 어떤 브랜치에서 테스트가 수행되었는지
